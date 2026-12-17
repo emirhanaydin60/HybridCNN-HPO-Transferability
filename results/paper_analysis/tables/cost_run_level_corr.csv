@@ -1,0 +1,16 @@
+subset,y,x,n,spearman,p
+main (12),final_s_per_epoch,params,12,0.8421104469870047,0.0005890784331518637
+main (12),final_s_per_epoch,base_filters,12,0.6477502756312958,0.022751806072576652
+main (12),final_s_per_epoch,batch_size,12,0.0,1.0
+main (12),final_s,params,12,0.7473730217009666,0.005205708030048652
+main (12),final_s,base_filters,12,0.6477502756312958,0.022751806072576652
+main (12),final_s,batch_size,12,0.0,1.0
+main (12),search_s,params,12,0.7578994022883042,0.004290026947401929
+main (12),search_s,base_filters,12,0.6477502756312958,0.022751806072576652
+main (12),search_s,batch_size,12,0.0,1.0
+main (12),runtime_s,params,12,0.7929873375794294,0.002090287465480577
+main (12),runtime_s,base_filters,12,0.6477502756312958,0.022751806072576652
+main (12),runtime_s,batch_size,12,0.0,1.0
+main (12),search_s_per_unique_training,params,12,0.7929873375794294,0.002090287465480577
+main (12),search_s_per_unique_training,base_filters,12,0.6477502756312958,0.022751806072576652
+main (12),search_s_per_unique_training,batch_size,12,0.0,1.0

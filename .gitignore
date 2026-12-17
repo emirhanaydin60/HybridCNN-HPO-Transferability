@@ -1,0 +1,20 @@
+# Data and generated training artifacts
+data/
+outputs/
+*.pth
+*.pt
+*.ckpt
+results/**/checkpoints/
+
+# Python caches and local environments
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+quantity,value
+Pooled SD of test accuracy across algorithms (n=3 each),0.01758230644710756
+"Min detectable standardized effect, paired t, n=3, alpha=.05, power=.80 (d_z)",3.2653538384596144
+"Min detectable standardized effect, two-sample t, n=3/group, power=.80 (d)",3.0711177794448608
+=> in test-accuracy points (two-sample d x pooled SD),0.05399733393336004
+Power of two-sample t at d=0.5 (n=3/group),0.07684904996035914
+Power of two-sample t at d=1.0 (n=3/group),0.15879087000520123
+"Smallest attainable two-sided exact Wilcoxon p, n=3 pairs",0.25
+Seeds per group needed for 80% power at d=0.5 (two-sample),64.0
+Seeds per group needed for 80% power at d=0.2 (two-sample),394.0

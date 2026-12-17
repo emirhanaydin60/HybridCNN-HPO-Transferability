@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "status": "completed",
+  "device": "cuda",
+  "cuda_device_name": "NVIDIA GeForce RTX 3060",
+  "python_version": "3.14.2",
+  "torch_version": "2.9.1+cu126",
+  "torchvision_version": "0.24.1+cu126",
+  "numpy_version": "2.3.5",
+  "cudnn_deterministic": true,
+  "cudnn_benchmark": false,
+  "deterministic_algorithms": false,
+  "source_checkpoint_loaded": false,
+  "best_checkpoint_sha256": "0b94df120aff116b8d22a8bff81208836d469dabd50a8a6b2d6d8ec5434e16b4",
+  "wall_seconds_including_test_evaluation": 9362.990091600048
+}

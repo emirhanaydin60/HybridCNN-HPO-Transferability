@@ -1,0 +1,169 @@
+experiment_id: CIFAR100-HybridCNN_GWO_Run3
+dataset: CIFAR100
+model: HybridCNN_GWO_Run3
+num_classes: 100
+class_names:
+- apple
+- aquarium_fish
+- baby
+- bear
+- beaver
+- bed
+- bee
+- beetle
+- bicycle
+- bottle
+- bowl
+- boy
+- bridge
+- bus
+- butterfly
+- camel
+- can
+- castle
+- caterpillar
+- cattle
+- chair
+- chimpanzee
+- clock
+- cloud
+- cockroach
+- couch
+- crab
+- crocodile
+- cup
+- dinosaur
+- dolphin
+- elephant
+- flatfish
+- forest
+- fox
+- girl
+- hamster
+- house
+- kangaroo
+- keyboard
+- lamp
+- lawn_mower
+- leopard
+- lion
+- lizard
+- lobster
+- man
+- maple_tree
+- motorcycle
+- mountain
+- mouse
+- mushroom
+- oak_tree
+- orange
+- orchid
+- otter
+- palm_tree
+- pear
+- pickup_truck
+- pine_tree
+- plain
+- plate
+- poppy
+- porcupine
+- possum
+- rabbit
+- raccoon
+- ray
+- road
+- rocket
+- rose
+- sea
+- seal
+- shark
+- shrew
+- skunk
+- skyscraper
+- snail
+- snake
+- spider
+- squirrel
+- streetcar
+- sunflower
+- sweet_pepper
+- table
+- tank
+- telephone
+- television
+- tiger
+- tractor
+- train
+- trout
+- tulip
+- turtle
+- wardrobe
+- whale
+- willow_tree
+- wolf
+- woman
+- worm
+input_size:
+- 3
+- 32
+- 32
+resize: none; CIFAR-100 images are already 32x32
+grayscale_to_rgb: false
+normalization: none; ToTensor scales uint8 [0,255] to float32 [0,1]
+training:
+  optimizer: Adam
+  learning_rate: 0.0014598678014005684
+  weight_decay: 0.0
+  batch_size: 32
+  augmentation: none
+  hyperparameters_source: results\main_experiment\GWO\run_03\summary.json
+protocol:
+  max_epochs: 50
+  selection_metric: validation_macro_f1
+  early_stopping_patience: 10
+  scheduler:
+    name: ReduceLROnPlateau
+    monitor: validation_macro_f1
+    mode: max
+    factor: 0.5
+    patience: 4
+  seed: 42
+  mixed_precision: false
+  gradient_accumulation_steps: 1
+pretrained: false
+initialization: random; no CIFAR-10 checkpoint weights loaded
+source_run:
+  hyperparameters:
+    shared_conv_kernel_size: 3
+    base_filters: 256
+    dilation: 1
+    final_neurons: 256
+    dropout: 0.10853740995306956
+    learning_rate: 0.0014598678014005684
+    batch_size: 32
+    se_ratio: 4
+  source_summary: results\main_experiment\GWO\run_03\summary.json
+  source_summary_sha256: d1bda63e376b5ed90ace31192d5be4db114e6e95fdc3aefaa0b7afe90bb2174f
+  source_checkpoint: results\main_experiment\GWO\run_03\best_model.pth
+  source_checkpoint_sha256: f9befc01d8bcda1ad2fc17b45dd39792dfc6c8d8a3b9aa44ebcb70f7dfb133b9
+  source_checkpoint_size_bytes: 12992501
+  source_run_seed: 44
+  source_parameter_count: 3239242
+  historical_test_metrics:
+    accuracy: 0.8722
+    macro_precision: 0.872122381068972
+    macro_recall: 0.8722000000000001
+    macro_f1: 0.8719263021907931
+    best_validation_accuracy: 0.8168
+  checkpoint_tensor_shapes_match: true
+  source_weights_loaded: false
+architecture:
+  in_channels: 3
+  img_size: 32
+  shared_conv_kernel_size: 3
+  base_filters: 256
+  dilation: 1
+  final_neurons: 256
+  dropout: 0.10853740995306956
+  se_ratio: 4
+  num_classes: 100

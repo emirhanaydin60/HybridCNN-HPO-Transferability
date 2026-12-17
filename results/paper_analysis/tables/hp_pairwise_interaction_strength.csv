@@ -1,0 +1,29 @@
+pair,interaction_variance_fraction
+Base filters x Learning rate (log10),0.026251180401146608
+Dropout x Learning rate (log10),0.00822206258288669
+Learning rate (log10) x Batch size,0.003737802548787035
+Kernel size x Dilation,0.003195484833982674
+Base filters x Dilation,0.0026209961779618905
+Base filters x Batch size,0.0022288529295906366
+Kernel size x Base filters,0.0017367390778082637
+Dilation x Learning rate (log10),0.0016918249068711875
+Base filters x Dropout,0.0012815231272399704
+Dropout x Batch size,0.001179812062341659
+Dilation x Dropout,0.0011163327501936488
+Dilation x Batch size,0.0006364956114502627
+Kernel size x Learning rate (log10),0.0006217733543331832
+Base filters x Final neurons,0.00025724033471504555
+Base filters x SE ratio,0.00017619252102063783
+Kernel size x Dropout,0.00016174737599462726
+Kernel size x Batch size,0.00010565291185372604
+Final neurons x Dropout,7.593231904826832e-05
+Final neurons x Learning rate (log10),5.251736934553707e-05
+Learning rate (log10) x SE ratio,5.11266438562224e-05
+Final neurons x Batch size,4.572422282936813e-05
+Dilation x SE ratio,1.3073450704526197e-05
+Dropout x SE ratio,1.0794150809759224e-05
+Dilation x Final neurons,8.062768124949333e-06
+Batch size x SE ratio,6.3483226651429286e-06
+Kernel size x Final neurons,3.3285425316591443e-06
+Final neurons x SE ratio,1.4690125690130248e-06
+Kernel size x SE ratio,3.2872923996254256e-07

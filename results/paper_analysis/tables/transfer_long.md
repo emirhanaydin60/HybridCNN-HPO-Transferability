@@ -1,0 +1,26 @@
+| dataset | model | resolution | accuracy | macro_f1 | params | train_s | best_epoch | status |
+|---|---|---|---|---|---|---|---|---|
+| CIFAR-10 | HybridCNN_GWO_Run1 | 32 | 0.8779 | 0.8783 | 7429418 | 11247.4698 | 44 | completed |
+| CIFAR-10 | HybridCNN_GWO_Run3 | 32 | 0.8624 | 0.8634 | 3239242 | 4706.6438 | 28 | completed |
+| CIFAR-10 | HybridCNN_WOA_Run3 | 32 | 0.8753 | 0.8754 | 7411658 | 11253.2155 | 46 | completed |
+| CIFAR-10 | efficientnet-b0 | 224 | 0.9093 | 0.9091 | 4020358 | 10111.1728 | 50 | completed |
+| CIFAR-10 | mobilenetv3-large | 224 | 0.8943 | 0.8941 | 4214842 | 6434.4869 | 50 | completed |
+| CIFAR-10 | shufflenetv2-1.5x | 224 | 0.8712 | 0.8710 | 2488874 | 4651.6402 | 39 | completed |
+| CIFAR-100 | HybridCNN_GWO_Run1 | 32 | 0.5865 | 0.5868 | 7452548 | 11794.5396 | 50 | completed |
+| CIFAR-100 | HybridCNN_GWO_Run3 | 32 | 0.5968 | 0.5981 | 3262372 | 6269.2271 | 49 | completed |
+| CIFAR-100 | HybridCNN_WOA_Run3 | 32 | 0.5723 | 0.5745 | 7423268 | 11610.5416 | 45 | completed |
+| CIFAR-100 | efficientnet-b0 | 224 | 0.6524 | 0.6529 | 4135648 | 9347.2739 | 45 | completed |
+| CIFAR-100 | mobilenetv3-large | 224 | 0.6220 | 0.6197 | 4330132 | 6216.2723 | 49 | completed |
+| CIFAR-100 | shufflenetv2-1.5x | 224 | 0.6066 | 0.6053 | 2581124 | 4824.8271 | 43 | completed |
+| DermaMNIST | HybridCNN_GWO_Run1 | 32 | 0.7521 | 0.5303 | 7428647 | 1760.6709 | 35 | completed |
+| DermaMNIST | HybridCNN_GWO_Run3 | 32 | 0.7666 | 0.5327 | 3238471 | 918.5146 | 34 | completed |
+| DermaMNIST | HybridCNN_WOA_Run3 | 32 | 0.7546 | 0.5491 | 7411271 | 1840.1318 | 43 | completed |
+| DermaMNIST | efficientnet-b0 | 224 | 0.7636 | 0.5243 | 4016515 | 1125.8599 | 28 | completed |
+| DermaMNIST | mobilenetv3-large | 224 | 0.6953 | 0.4190 | 4210999 | 549.0968 | 18 | completed |
+| DermaMNIST | shufflenetv2-1.5x | 224 | 0.7312 | 0.4608 | 2485799 | 321.0231 | 11 | completed |
+| OrganSMNIST | HybridCNN_GWO_Run1 | 32 | 0.8091 | 0.7706 | 7429675 | 3747.7780 | 49 | completed |
+| OrganSMNIST | HybridCNN_GWO_Run3 | 32 | 0.8011 | 0.7606 | 3239499 | 2079.1453 | 37 | completed |
+| OrganSMNIST | HybridCNN_WOA_Run3 | 32 | 0.8106 | 0.7770 | 7411787 | 3203.1675 | 32 | completed |
+| OrganSMNIST | efficientnet-b0 | 224 | 0.8190 | 0.7797 | 4021639 | 2771.8158 | 32 | completed |
+| OrganSMNIST | mobilenetv3-large | 224 | 0.8151 | 0.7731 | 4216123 | 2232.0121 | 43 | completed |
+| OrganSMNIST | shufflenetv2-1.5x | 224 | 0.7902 | 0.7509 | 2489899 | 713.3817 | 12 | completed |
